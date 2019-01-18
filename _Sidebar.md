@@ -1,3 +1,6 @@
+Getting Started
+* [[Home|Home]]
+
 Admin Guide
 * [[Programs|Programs]]
 * [[Questions|Questions]]
