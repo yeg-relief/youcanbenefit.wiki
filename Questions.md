@@ -9,11 +9,11 @@ We will add a question to YCB. Before you do this, make sure you have first made
 
 Once you have done this, click on "Screener" to get started.         
 
-<img src="https://github.com/yeg-relief/design/blob/master/pictures/add_question.PNG?raw=true" width=200/>
+<img src="https://i.imgur.com/i8gLplO.png" width=200/>
 
 Click the + button.
 
-<img src="https://github.com/yeg-relief/design/blob/master/pictures/add_question_fields.PNG?raw=true" width=800/>
+<img src="https://i.imgur.com/ghYbGRu.png" width=800/>
 
 Enter the question that you would like to add at question label. The orange drop-down will be the list of the keys that have been created. If you would like a multi-question, then check "Exapandable" and add new questions.
 
@@ -29,7 +29,7 @@ This answer will correspond to the key variable type. For an example key "age : 
 
 
 
-<img src="https://github.com/yeg-relief/design/blob/master/pictures/add_question_list.PNG?raw=true" width=300/>
+<img src="https://i.imgur.com/1G3zYBC.png" width=300/>
 
 To change the order of your questions, simply click and drag.
 
