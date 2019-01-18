@@ -1,9 +1,9 @@
-This guide will teach YCB users how to create new screener questions and how they should choose a key.
+This guide will teach admins how to create new screener questions and how to choose a key.
 
-Users are asked **questions**. Based on these questions, users will qualify for **programs** based on their answers.
+Users are asked **questions**. Based on these questions users will qualify for **programs** based on their answers.
 
 ## Example
-We will add a question to YCB. Before you do this, make sure you have first made a [key(s)](https://github.com/yeg-relief/design/wiki/Keys).The keys will hold the user's answer to the question. 
+We will add a question to YCB. Before you do this, make sure you have first made a [key(s)](https://github.com/yeg-relief/youcanbenefit/wiki/Keys). The keys will hold the user's answer to the question. 
 
 <img src="https://github.com/yeg-relief/design/blob/master/pictures/admin-bar.png?raw=true" width=400/>
 
@@ -11,11 +11,12 @@ Once you have done this, click on "Screener" to get started.
 
 <img src="https://github.com/yeg-relief/design/blob/master/pictures/add_question.PNG?raw=true" width=200/>
 
-Click the + button
+Click the + button.
 
 <img src="https://github.com/yeg-relief/design/blob/master/pictures/add_question_fields.PNG?raw=true" width=800/>
 
-Fill in the appropriate fields. The orange drop down will be the list of your keys and of which the answer will be stored. If you would like a multi-question, check "Exapandable" and similarly add new questions.
+Enter the question that you would like to add at question label. The orange drop-down will be the list of the keys that have been created. If you would like a multi-question, then check "Exapandable" and add new questions.
+
 For input type:
 - **multiselect**:     
 'question text' will be the question to the answer 'key'
@@ -24,7 +25,7 @@ This is a multiple choice answer. Add an option value by typing in a possible an
 - **toggle**:     
 This will be for true/false answers.
 - **type**:     
-This answer will correspond to the key variable type. i.e for an example key "age : integer" the answer field will be an integer type.
+This answer will correspond to the key variable type. For an example key "age : integer" the answer field will be an integer type.
 
 
 
