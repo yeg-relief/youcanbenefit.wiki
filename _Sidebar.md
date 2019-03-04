@@ -4,7 +4,6 @@ Getting Started
 Admin Guide
 * [[Programs|Programs]]
 * [[Questions|Questions]]
-* [[Keys|Keys]]
 * [[Queries|Queries]]
 
 Developer Documentation
