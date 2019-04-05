@@ -1,4 +1,4 @@
-Each program is filtered based on **queries**. For example, you may qualify for a **program** if you satisfy the "low income" **query** and also the "has children" **query**. Let's take a look at an example.
+Each program is filtered based on **queries**. Let's take a look at an example.
 
 ## Example
 The City of Edmonton has a program called Leisure Access Program that citizens can qualify for. We have an info page on it [here](https://www.edmonton.ca/programs_services/leisure-access-program.aspx). The primary way citizens can qualify for LAP is based on their income level.
@@ -7,7 +7,7 @@ The City of Edmonton has a program called Leisure Access Program that citizens c
 
 For now we will take into consideration only the household income for Monthly Pass ignoring the middle column. We will add queries to YCB to allow our screener questions to qualify the correct applicants for this program. First, if you aren't already logged in as admin, click the lock in the top right corner and log in. You will now see the admin bar.
 
-<img src="https://i.imgur.com/Bkq8xgE.png" width=400/>
+<img src="https://i.imgur.com/Fljnv1t.png" width=400/>
 
 Select programs. For this example, we will assume you already have a program setup. If not, please see the programs wiki page. Click the edit icon (a little pencil) on the program you would like to add queries to.
 
@@ -15,14 +15,12 @@ Select programs. For this example, we will assume you already have a program set
 
 Click the edit program queries button near the top.
 
-<img src="https://i.imgur.com/NnnJsc1.png" />
+<img src="https://i.imgur.com/08ggQ5y.png" width=600/>
 
-In this case, we have a couple queries already created. If you don't have any, that's okay. We're going to add some new queries. Remember the table shown previously? We're going to create a query that allows a single person with no kids to get access to the Leisure Access Program. Click the new query button. Then click the new condition button. 
+In this case, we already have some queries. We're going to create a new query that allows a single person with no kids to get access to the Leisure Access Program. Click the new query button. Then click the new condition button. There will be a drop-down menu to select a question. If the input type is a number input, there will be a drop-down menu for a qualifier (<, <=, =, >=, >) and a field to enter a number. If the input type is toggle, then there will be a true or false option.
 
-On the left side are keys. If you're interested in learning more about these, please see the keys page. On the right are values. Select children to be false.
+<img src="https://i.imgur.com/aK5TlrU.png" width=600/>
 
-<img src="https://i.imgur.com/1JRvAzf.png" width=300/>
+Select false for the spouse question and <= 31673 for the income question. Finally, click the save button.
 
-Next, add spouse is false and grossincome is <= 31673. Finally, click the save button.
-
-Congratulations! We have successfully allowed single applicants to qualify for the leisure access program.
+We have successfully allowed single applicants to qualify for the Leisure Access Program.
