@@ -4,16 +4,16 @@
 
 First log into administration by clicking on the lock in the top right corner.
 
-<img src="https://i.imgur.com/Bkq8xgE.png" width=400/>
+<img src="https://i.imgur.com/d3ENQwi.png" width=50/>
 
 To add a **program** click on Programs.
 
-<img src="https://i.imgur.com/u0XzYY3.png" width=300/>
+<img src="https://imgur.com/Fljnv1t.png" width=400/>
 
 Next click on the + button to start creating a program.
 
-<img src="https://i.imgur.com/K687Dn5.png" width=600/>
+<img src="https://i.imgur.com/ifVzO99.png" width=300/>
 
-Fill in the fields. You will notice there are two links. Detail-link will be any extra links you want to add to the program. Type in the link and then click on the check mark beside it to add it to the list. You may add more than one link. The second link (www.link.ca) will be the main link that you will want your users going to. 
+Enter a title for the program, a program description, and the program details. Add tags to the program for the different categories that the program will belong to.
 
-Similarly for tag, type in a tag and then click the check mark beside it to add it. A tag is like a category. (e.g. for an old age security program, you would want to add a tag called "Senior" or something similar.)
+<img src="https://i.imgur.com/sqF2Bdh.png" width=600/>
