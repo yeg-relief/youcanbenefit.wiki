@@ -1,35 +1,34 @@
-This guide will teach admins how to create new screener questions and how to choose a key.
+This guide will teach admins how to create new screener questions.
 
-Users are asked **questions**. Based on these questions users will qualify for **programs** based on their answers.
+Users are asked **questions**. Based on these questions and their answers, users will qualify for **programs**.
 
 ## Example
-We will add a question to YCB. Before you do this, make sure you have first made a [key(s)](https://github.com/yeg-relief/youcanbenefit/wiki/Keys). The keys will hold the user's answer to the question. 
+We will add a question to YCB.
 
-<img src="https://github.com/yeg-relief/design/blob/master/pictures/admin-bar.png?raw=true" width=400/>
+Once you have done this, click on "Screener" to get started.
 
-Once you have done this, click on "Screener" to get started.         
-
-<img src="https://i.imgur.com/i8gLplO.png" width=200/>
+<img src="https://i.imgur.com/Fljnv1t.png" width=400/>
 
 Click the + button.
 
-<img src="https://i.imgur.com/ghYbGRu.png" width=800/>
+<img src="https://i.imgur.com/i8gLplO.png" width=200/>
 
-Enter the question that you would like to add at question label. The orange drop-down will be the list of the keys that have been created. If you would like a multi-question, then check "Exapandable" and add new questions.
+
+Enter the question that you would like to add. If you would like a multi-question, then check "Exapandable" and add new questions.
 
 For input type:
 - **multiselect**:     
-'question text' will be the question to the answer 'key'
-- **select**:     
-This is a multiple choice answer. Add an option value by typing in a possible answer, then click add. You can add multiple answers.
+- Enter multiple options that the user can choose from. This will be a list of true/false options.
+- **number input**:     
+This will be a number that the user will enter. For example, if the question asks for the user's age, then the input type should be number input and the user will be asked to input a number.
 - **toggle**:     
-This will be for true/false answers.
-- **type**:     
-This answer will correspond to the key variable type. For an example key "age : integer" the answer field will be an integer type.
+This will be for true/false questions.
+
+<img src="https://i.imgur.com/iBF36jD.png" width=800/>
 
 
+To change the order of your questions, simply click a question and drag.
 
-<img src="https://i.imgur.com/1G3zYBC.png" width=300/>
+<img src="https://i.imgur.com/io2Cpee.png" width=300/>
 
-To change the order of your questions, simply click and drag.
 
